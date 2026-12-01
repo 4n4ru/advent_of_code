@@ -1,7 +1,5 @@
 package dev.runje.ana.year2023.day03;
 
-import lombok.extern.java.Log;
-
 import java.io.BufferedReader;
 import java.io.FileReader;
 import java.lang.invoke.MethodHandles;
@@ -10,12 +8,13 @@ import java.util.Arrays;
 import java.util.HashMap;
 import java.util.function.Predicate;
 import java.util.logging.Level;
+import java.util.logging.Logger;
 
 import static dev.runje.ana.Helpers.getPath;
 import static java.lang.Character.isDigit;
 
-@Log
 public class Day03 {
+    private static final Logger log = Logger.getLogger(Day03.class.getName());
 
     public static void main(String[] args) {
         String[] directory = MethodHandles.lookup().lookupClass().getPackageName().split("\\.");

@@ -1,19 +1,18 @@
 package dev.runje.ana.year2024.day01;
 
-import lombok.extern.java.Log;
-
 import java.io.BufferedReader;
 import java.io.FileReader;
 import java.lang.invoke.MethodHandles;
 import java.util.Collections;
 import java.util.List;
 import java.util.logging.Level;
+import java.util.logging.Logger;
 
 import static dev.runje.ana.Helpers.getPath;
 import static java.lang.Math.abs;
 
-@Log
 public class Day01 {
+    private static final Logger log = Logger.getLogger(Day01.class.getName());
 
     public static void main(String[] args) {
         String[] directory = MethodHandles.lookup().lookupClass().getPackageName().split("\\.");

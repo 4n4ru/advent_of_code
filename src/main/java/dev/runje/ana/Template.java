@@ -1,17 +1,16 @@
 package dev.runje.ana;
 
-import lombok.extern.java.Log;
-
 import java.io.BufferedReader;
 import java.io.FileReader;
 
 import java.lang.invoke.MethodHandles;
 import java.util.logging.Level;
+import java.util.logging.Logger;
 
 import static dev.runje.ana.Helpers.getPath;
 
-@Log
 public class Template {
+    private static final Logger log = Logger.getLogger(Template.class.getName());
 
     public static void main(String[] args) {
         String[] directory = MethodHandles.lookup().lookupClass().getPackageName().split("\\.");

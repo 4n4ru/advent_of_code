@@ -1,10 +1,10 @@
 package dev.runje.ana.year2015.day04;
 
-import lombok.extern.java.Log;
+import java.util.logging.Logger;
 import org.apache.commons.codec.digest.DigestUtils;
 
-@Log
 public class Day04 {
+    private static final Logger log = Logger.getLogger(Day04.class.getName());
 
     public static void main(String[] args) {
         int result1 = 0;

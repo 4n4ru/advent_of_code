@@ -1,6 +1,5 @@
 package dev.runje.ana.year2024.day02;
 
-import lombok.extern.java.Log;
 import org.apache.commons.lang3.ArrayUtils;
 
 import java.io.BufferedReader;
@@ -8,12 +7,13 @@ import java.io.FileReader;
 import java.lang.invoke.MethodHandles;
 import java.util.Arrays;
 import java.util.logging.Level;
+import java.util.logging.Logger;
 
 import static dev.runje.ana.Helpers.getPath;
 import static java.lang.Math.abs;
 
-@Log
 public class Day02 {
+    private static final Logger log = Logger.getLogger(Day02.class.getName());
 
     static int minStep = 1;
     static int maxStep = 3;
