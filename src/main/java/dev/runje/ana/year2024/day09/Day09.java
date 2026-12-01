@@ -1,7 +1,5 @@
 package dev.runje.ana.year2024.day09;
 
-import lombok.extern.java.Log;
-
 import java.io.BufferedReader;
 import java.io.FileReader;
 import java.lang.invoke.MethodHandles;
@@ -11,11 +9,13 @@ import java.util.Collections;
 import java.util.List;
 import java.util.Objects;
 import java.util.logging.Level;
+import java.util.logging.Logger;
 
 import static dev.runje.ana.Helpers.getPath;
 
-@Log
 public class Day09 {
+    private static final Logger log = Logger.getLogger(Day09.class.getName());
+
     public static void main(String[] args) {
         String[] directory = MethodHandles.lookup().lookupClass().getPackageName().split("\\.");
         String inputFilePath = getPath("input", directory);
