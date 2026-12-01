@@ -40,3 +40,4 @@ build/
 
 ### Puzzle Input files
 **/input.txt
+/.sdkmanrc
