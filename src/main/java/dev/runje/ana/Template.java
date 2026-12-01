@@ -18,6 +18,7 @@ public class Template {
 //        String inputFilePath = getPath("example", directory);
         int result1 = 0;
         int result2 = 0;
+        long start = System.nanoTime();
         try {
             BufferedReader br = new BufferedReader(new FileReader(inputFilePath));
             for (String line: br.lines().toList()) {
@@ -29,6 +30,7 @@ public class Template {
         }
         System.out.printf("Result of part 1: %d\n", result1);
         System.out.printf("Result of part 2: %d\n", result2);
+        System.out.printf("Time: %.3f ms%n", (System.nanoTime() - start) / 1_000_000.0);
 
     }
 
